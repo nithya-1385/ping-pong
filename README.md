@@ -5,7 +5,7 @@ A modular, step-by-step developed real-time Ping Pong game using Python and Pyga
 ---
 
 ## 📁 File Structure
-
+```bash
 ping-pong_Task1/              # Initial collision refinement
 ├── main.py                   # Entry point of the game
 ├── requirements.txt          # Python dependencies
@@ -45,7 +45,7 @@ ping-pong_Task4_Final/        # Final version with all tasks + sounds
     ├── paddle_hit.wav
     ├── wall_bounce.wav
     └── score.wav
-
+```
 ---
 
 ## 🛠 Tasks Implemented
@@ -122,3 +122,4 @@ When the game ends, the replay menu will appear automatically.
 📌 Developed by
 Name: Nithya Prashaanthi. R
 SRN: PES1UG23CS406
+
